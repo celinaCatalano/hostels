@@ -56,6 +56,21 @@ During this step we will be using an agent (workspace) to write the project docu
 
 Finally, verify the new endpoint is working by trying it out by going to the `/docs` endpoint and confirming that the endpoint shows up.
 
+## API routes
+
+The API provides the following endpoints:
+
+- `GET /countries` returns the available countries.
+- `GET /regions` returns the available regions.
+- `GET /regions/{region}` returns the cities in a region. An unknown region returns `404` with `{"detail": "Region not found"}`.
+- `GET /countries/{country}/{city}/{month}` returns the monthly high and low temperatures.
+
+Run the test suite from the repository root:
+
+```bash
+python -m pytest -q
+```
+
 
 🚀 Congratulations, through the exercise, you haven't only used copilot to generate code but also done it in an interactive and fun way! You can use GitHub Copilot to not only generate code, but write documentation, test your applications and more.
 
