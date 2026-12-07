@@ -65,6 +65,18 @@ The API provides the following endpoints:
 - `GET /regions/{region}` returns the cities in a region. An unknown region returns `404` with `{"detail": "Region not found"}`.
 - `GET /countries/{country}/{city}/{month}` returns the monthly high and low temperatures.
 
+## Run the API in Codespaces
+
+The Dev Container starts the API on port `8000` and forwards that port.
+Open the **Ports** tab in VS Code and use the forwarded port link to access
+the API documentation at `/docs`.
+
+If the API is not running, start it from the Codespaces terminal:
+
+```bash
+/home/vscode/venv/bin/uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+```
+
 Run the test suite from the repository root:
 
 ```bash

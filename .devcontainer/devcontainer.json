@@ -13,7 +13,7 @@
 	"customizations": {
 	  "codespaces": {
 		"openFiles": [
-		  "main.py",
+		  "main.py"
 		]
 	  },
 	  "vscode": {
@@ -28,7 +28,7 @@
 	  }
 	},
 	"postAttachCommand": {
-	  "server": "/home/vscode/venv/bin/uvicorn --host 0.0.0.0 main:app --reload"
+	  "server": "/home/vscode/venv/bin/uvicorn main:app --host 0.0.0.0 --port 8000 --reload"
 	},
 	"portsAttributes": {
 	  "8000": {
@@ -37,4 +37,4 @@
 	  }
 	},
 	"remoteUser": "vscode"
-  }
+}
